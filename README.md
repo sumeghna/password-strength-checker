@@ -43,3 +43,5 @@ python -m unittest test_checker.py
 - **Common passwords:** a short list of well-known weak passwords is always rated "Very weak."
 - **Rating:** the points are added up and mapped to Weak, Fair, Good, or Strong.
 - **Tips:** the tool lists what's missing, such as length, character types, or a common password.
+
+**Live demo:** https://password-strength-checker-izcqxauhzkh3tqeptub9jp.streamlit.app/
