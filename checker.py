@@ -20,3 +20,17 @@ COMMON_PASSWORDS = {"password", "123456", "qwerty", "letmein", "admin", "welcome
 
 def is_common(password):
     return password.lower() in COMMON_PASSWORDS
+def rate_password(password):
+    if is_common(password):
+        return "Very weak"
+
+    total = score_length(password) + score_char_types(password)
+
+    if total <= 1:
+        return "Weak"
+    elif total <= 3:
+        return "Fair"
+    elif total <= 5:
+        return "Good"
+    else:
+        return "Strong"
