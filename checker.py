@@ -34,3 +34,18 @@ def rate_password(password):
         return "Good"
     else:
         return "Strong"
+def get_feedback(password):
+    tips = []
+    if len(password) < 12:
+        tips.append("Use 12 or more characters.")
+    if not any(c.islower() for c in password):
+        tips.append("Add lowercase letters.")
+    if not any(c.isupper() for c in password):
+        tips.append("Add uppercase letters.")
+    if not any(c.isdigit() for c in password):
+        tips.append("Add numbers.")
+    if not any(not c.isalnum() for c in password):
+        tips.append("Add symbols like ! or #.")
+    if is_common(password):
+        tips.append("This is a very common password. Avoid it.")
+    return tips    
