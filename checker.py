@@ -16,3 +16,7 @@ def score_char_types(password):
     if any(not c.isalnum() for c in password):
         count += 1
     return count         
+COMMON_PASSWORDS = {"password", "123456", "qwerty", "letmein", "admin", "welcome", "password123"}
+
+def is_common(password):
+    return password.lower() in COMMON_PASSWORDS
