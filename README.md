@@ -36,3 +36,10 @@ python -m unittest test_checker.py
 - `test_checker.py`: unit tests
 - `app.py`: web version (coming soon)
 
+## What it checks
+
+- **Length:** under 8 characters scores 0, 8 to 11 scores 1, and 12 or more scores 2.
+- **Character types:** one point each for lowercase letters, uppercase letters, numbers, and symbols.
+- **Common passwords:** a short list of well-known weak passwords is always rated "Very weak."
+- **Rating:** the points are added up and mapped to Weak, Fair, Good, or Strong.
+- **Tips:** the tool lists what's missing, such as length, character types, or a common password.
